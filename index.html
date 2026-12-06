@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reizzy7</title>
+
+  <!-- Primary SEO Meta Tags -->
+  <meta name="title" content="Reizzy7 | Muhamad Raihan Firdaus - Portfolio" />
+  <meta
+    name="description"
+    content="Website portofolio resmi Muhamad Raihan Firdaus (Reizzy7) - Mahasiswa S1 Teknologi Rekayasa Perangkat Lunak Politeknik Negeri Lampung. Layanan Web Development, UI/UX Design, SRS Document, dan UML Diagram."
+  />
+  <meta
+    name="keywords"
+    content="Reizzy7, Reizzy, Reizzy - Student, Muhamad Raihan Firdaus, Portofolio Muhamad Raihan Firdaus, Web Developer Lampung, UI UX Designer, Politeknik Negeri Lampung, Teknologi Rekayasa Perangkat Lunak"
+  />
+  <meta name="author" content="Muhamad Raihan Firdaus" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="theme-color" content="#070518" />
+
+  <!-- Ganti URL canonical dan og:url sesuai domain Vercel kamu setelah deploy -->
+  <link rel="canonical" href="https://reizzy7.vercel.app/" />
+  <!-- Google Search Console Verification (ganti content dengan kode verifikasi dari Google Search Console) -->
+  <!-- <meta name="google-site-verification" content="KODE_VERIFIKASI_GOOGLE_SEARCH_CONSOLE" /> -->
+
+  <!-- Open Graph / Facebook / WhatsApp Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://reizzy7.vercel.app/" />
+  <meta property="og:site_name" content="Reizzy7" />
+  <meta property="og:title" content="Reizzy7 | Muhamad Raihan Firdaus" />
+  <meta
+    property="og:description"
+    content="Setiap hari adalah kesempatan untuk menjadi versi terbaik dari diri sendiri. Portofolio Muhamad Raihan Firdaus - Web Development, UI/UX Design, SRS Document, UML Diagram."
+  />
+  <meta property="og:image" content="https://reizzy7.vercel.app/assets/profile.jpg" />
+  <meta property="og:locale" content="id_ID" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://reizzy7.vercel.app/" />
+  <meta name="twitter:title" content="Reizzy7 | Muhamad Raihan Firdaus" />
+  <meta
+    name="twitter:description"
+    content="Portofolio Muhamad Raihan Firdaus (Reizzy7) - Mahasiswa S1 Teknologi Rekayasa Perangkat Lunak Politeknik Negeri Lampung."
+  />
+  <meta name="twitter:image" content="https://reizzy7.vercel.app/assets/profile.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/profile.jpg" />
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Structured Data (JSON-LD) agar lebih mudah dikenali Google Search -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Muhamad Raihan Firdaus",
+      "alternateName": ["Reizzy7", "Reizzy"],
+      "url": "https://reizzy7.vercel.app/",
+      "image": "https://reizzy7.vercel.app/assets/profile.jpg",
+      "email": "mailto:raihanfirdaus627@gmail.com",
+      "telephone": "+621539258220",
+      "jobTitle": "Software Engineering Student & Web Developer",
+      "description": "Mahasiswa S1 Teknologi Rekayasa Perangkat Lunak di Politeknik Negeri Lampung yang berfokus pada Web Development, UI/UX Design, SRS Document, dan UML Diagram.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Merak Batin",
+        "addressLocality": "Natar",
+        "addressRegion": "Lampung Selatan",
+        "postalCode": "35362",
+        "addressCountry": "ID"
+      },
+      "alumniOf": [
+        {
+          "@type": "EducationalOrganization",
+          "name": "SMP IT Insan Taqwa Lampung"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "Ponpes MA Minhadlul Ulum"
+        }
+      ],
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Politeknik Negeri Lampung"
+      },
+      "sameAs": [
+        "https://github.com/reizzy7",
+        "https://instagram.com/reizzy7",
+        "https://wa.me/621539258220"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Galaxy Animated Starfield Canvas (Active in Dark Mode) -->
+  <canvas id="galaxy-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Nebula / Editorial Light Blobs -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+
+  <!-- Navigation Transition Effect Curtain -->
+  <div id="nav-transition-overlay" class="nav-transition-overlay" aria-hidden="true">
+    <div class="nav-transition-beam"></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo nav-trigger" data-target="hero">
+        <span class="brand-emblem" aria-hidden="true">
+          <i class="fa-solid fa-meteor"></i>
+        </span>
+        <span class="brand-text">Reizzy - Student</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li>
+            <a href="#services" class="nav-link nav-trigger" data-target="services">
+              <i class="fa-solid fa-layer-group nav-item-icon"></i>
+              <span>Services</span>
+            </a>
+          </li>
+          <li>
+            <a href="#skills" class="nav-link nav-trigger" data-target="skills">
+              <i class="fa-solid fa-microchip nav-item-icon"></i>
+              <span>Skills</span>
+            </a>
+          </li>
+          <li>
+            <a href="#educations" class="nav-link nav-trigger" data-target="educations">
+              <i class="fa-solid fa-graduation-cap nav-item-icon"></i>
+              <span>Educations</span>
+            </a>
+          </li>
+          <li>
+            <a href="#hobby" class="nav-link nav-trigger" data-target="hobby">
+              <i class="fa-solid fa-heart nav-item-icon"></i>
+              <span>Hobby</span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="nav-link nav-trigger" data-target="contact">
+              <i class="fa-solid fa-paper-plane nav-item-icon"></i>
+              <span>Contact</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Ubah mode gelap atau terang"
+          title="Ubah Tema Gelap / Terang"
+        >
+          <span class="theme-icon-wrap">
+            <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+            <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+          </span>
+          <span class="theme-burst" aria-hidden="true"></span>
+        </button>
+
+        <button
+          type="button"
+          id="hamburger-btn"
+          class="hamburger-btn"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Backdrop -->
+  <div id="nav-backdrop" class="nav-backdrop" aria-hidden="true"></div>
+
+  <main>
+    <!-- Hero / Profile Section -->
+    <section id="hero" class="hero-section section-anchor">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-item">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>Reizzy7 &bull; Personal Portfolio</span>
+          </div>
+
+          <p class="hero-greeting">Halo, saya</p>
+
+          <h1 class="hero-name" aria-label="Muhamad Raihan Firdaus">
+            <span id="typed-name" class="typed-text"></span><span class="typing-cursor" aria-hidden="true">|</span>
+          </h1>
+
+          <p class="hero-role">
+            <i class="fa-solid fa-user-graduate" style="--icon-color: #a78bfa;"></i>
+            <span>S1 Teknologi Rekayasa Perangkat Lunak &mdash; Politeknik Negeri Lampung</span>
+          </p>
+
+          <blockquote class="hero-description">
+            "Setiap hari adalah kesempatan untuk menjadi versi terbaik dari diri sendiri. Melalui proses, pengalaman, dan konsistensi, saya percaya bahwa pertumbuhan bukan tentang seberapa cepat kita melangkah, melainkan seberapa jauh kita bersedia berkembang. Singkatnya berkembanglah setiap hari."
+          </blockquote>
+
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn btn-primary nav-trigger" data-target="contact">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Kirim Pesan</span>
+            </a>
+            <a href="#services" class="btn btn-outline nav-trigger" data-target="services">
+              <i class="fa-solid fa-compass"></i>
+              <span>Lihat Layanan</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-item">
+          <div class="photo-frame-outer">
+            <div class="photo-orbit-ring" aria-hidden="true"></div>
+            <div class="photo-orbit-ring ring-reverse" aria-hidden="true"></div>
+            <div class="photo-card">
+              <img
+                src="assets/profile.jpg"
+                alt="Foto Muhamad Raihan Firdaus (Reizzy7)"
+                class="profile-photo"
+              />
+              <div class="photo-caption">
+                <i class="fa-solid fa-star" style="--icon-color: #facc15;"></i>
+                <span>Reizzy7</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Services Section -->
+    <section id="services" class="content-section section-anchor">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker">01 &bull; Layanan</span>
+          <h2 class="section-title">Services</h2>
+          <p class="section-subtitle">
+            Solusi digital dan perancangan sistem perangkat lunak yang terstruktur, modern, dan siap dikembangkan.
+          </p>
+        </div>
+
+        <div class="cards-grid services-grid">
+          <article class="glass-card service-card reveal-item" style="--icon-color: #38bdf8;">
+            <div class="icon-box">
+              <i class="fa-solid fa-code" aria-hidden="true"></i>
+            </div>
+            <h3>Web Development</h3>
+            <p>Membangun website responsif, cepat, bersih, serta fungsional untuk kebutuhan personal maupun bisnis.</p>
+          </article>
+
+          <article class="glass-card service-card reveal-item" style="--icon-color: #f472b6;">
+            <div class="icon-box">
+              <i class="fa-solid fa-pen-nib" aria-hidden="true"></i>
+            </div>
+            <h3>UI/UX Design</h3>
+            <p>Merancang antarmuka elegan dengan fokus pada pengalaman pengguna yang intuitif dan nyaman.</p>
+          </article>
+
+          <article class="glass-card service-card reveal-item" style="--icon-color: #34d399;">
+            <div class="icon-box">
+              <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+            </div>
+            <h3>SRS Document</h3>
+            <p>Menyusun dokumen Software Requirements Specification secara sistematis, detail, dan terstandar.</p>
+          </article>
+
+          <article class="glass-card service-card reveal-item" style="--icon-color: #a78bfa;">
+            <div class="icon-box">
+              <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+            </div>
+            <h3>UML Diagram</h3>
+            <p>Membuat pemodelan sistem (Use Case, Activity, Sequence, Class Diagram) untuk arsitektur perangkat lunak.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Skills Section -->
+    <section id="skills" class="content-section section-anchor">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker">02 &bull; Keahlian</span>
+          <h2 class="section-title">Skills</h2>
+          <p class="section-subtitle">
+            Teknologi, perangkat desain, infrastruktur server, serta keahlian kebugaran yang saya kuasai.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- VS Code -->
+          <div class="glass-card skill-card reveal-item" style="--icon-color: #38bdf8;">
+            <div class="icon-box">
+              <svg class="custom-svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.583 2.155a1.5 1.5 0 0 0-1.576.143L8.273 9.357 4.31 6.377a1 1 0 0 0-1.267.07L1.86 7.515a1 1 0 0 0-.005 1.482L5.32 12l-3.465 3.003a1 1 0 0 0 .005 1.482l1.183 1.068a1 1 0 0 0 1.267.07l3.963-2.98 7.734 7.059a1.5 1.5 0 0 0 2.51-1.108V3.263a1.5 1.5 0 0 0-.934-1.108Zm-1.083 5.1v9.49L11.21 12l5.29-4.745Z" />
+              </svg>
+            </div>
+            <h3>VS Code</h3>
+            <span class="skill-tag">Code Editor</span>
+          </div>
+
+          <!-- Frontend -->
+          <div class="glass-card skill-card reveal-item" style="--icon-color: #fb923c;">
+            <div class="icon-box">
+              <i class="fa-solid fa-desktop" aria-hidden="true"></i>
+            </div>
+            <h3>Frontend</h3>
+            <span class="skill-tag">UI &amp; Interactive Web</span>
+          </div>
+
+          <!-- Backend -->
+          <div class="glass-card skill-card reveal-item" style="--icon-color: #34d399;">
+            <div class="icon-box">
+              <i class="fa-solid fa-server" aria-hidden="true"></i>
+            </div>
+            <h3>Backend</h3>
+            <span class="skill-tag">Logic &amp; API</span>
+          </div>
+
+          <!-- Database -->
+          <div class="glass-card skill-card reveal-item" style="--icon-color: #facc15;">
+            <div class="icon-box">
+              <i class="fa-solid fa-database" aria-hidden="true"></i>
+            </div>
+            <h3>Database</h3>
+            <span class="skill-tag">Data Management</span>
+          </div>
+
+          <!-- Ubuntu Server -->
+          <div class="glass-card skill-card reveal-item" style="--icon-color: #ff6b35;">
+            <div class="icon-box">
+              <i class="fa-brands fa-ubuntu" aria-hidden="true"></i>
+            </div>
+            <h3>Ubuntu Server</h3>
+            <span class="skill-tag">Linux &amp; Deployment</span>
+          </div>
+
+          <!-- Wordpress -->
+          <div class="glass-card skill-card reveal-item" style="--icon-color: #60a5fa;">
+            <div class="icon-box">
+              <i class="fa-brands fa-wordpress" aria-hidden="true"></i>
+            </div>
+            <h3>Wordpress</h3>
+            <span class="skill-tag">CMS Platform</span>
+          </div>
+
+          <!-- Figma -->
+          <div class="glass-card skill-card reveal-item" style="--icon-color: #c084fc;">
+            <div class="icon-box">
+              <i class="fa-brands fa-figma" aria-hidden="true"></i>
+            </div>
+            <h3>Figma</h3>
+            <span class="skill-tag">UI/UX Prototyping</span>
+          </div>
+
+          <!-- Canva -->
+          <div class="glass-card skill-card reveal-item" style="--icon-color: #22d3ee;">
+            <div class="icon-box">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+            </div>
+            <h3>Canva</h3>
+            <span class="skill-tag">Graphic Design</span>
+          </div>
+
+          <!-- GitHub -->
+          <div class="glass-card skill-card reveal-item" style="--icon-color: #cbd5e1;">
+            <div class="icon-box">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </div>
+            <h3>GitHub</h3>
+            <span class="skill-tag">Version Control</span>
+          </div>
+
+          <!-- Personal Trainer Gym -->
+          <div class="glass-card skill-card reveal-item" style="--icon-color: #f43f5e;">
+            <div class="icon-box">
+              <i class="fa-solid fa-dumbbell" aria-hidden="true"></i>
+            </div>
+            <h3>Personal Trainer Gym</h3>
+            <span class="skill-tag">Fitness &amp; Coaching</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Educations Section -->
+    <section id="educations" class="content-section section-anchor">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker">03 &bull; Pendidikan</span>
+          <h2 class="section-title">Educations</h2>
+          <p class="section-subtitle">
+            Perjalanan akademik dan pembentukan karakter yang terus mendorong saya untuk berkembang.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal-item" style="--icon-color: #2dd4bf;">
+            <div class="timeline-marker icon-box">
+              <i class="fa-solid fa-school" aria-hidden="true"></i>
+            </div>
+            <div class="glass-card timeline-content">
+              <span class="timeline-year">2019 - 2022</span>
+              <h3>SMP IT INSAN TAQWA LAMPUNG</h3>
+              <p>Menempuh pendidikan menengah pertama dengan fondasi disiplin, keislaman, dan karakter.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-item" style="--icon-color: #fbbf24;">
+            <div class="timeline-marker icon-box">
+              <i class="fa-solid fa-mosque" aria-hidden="true"></i>
+            </div>
+            <div class="glass-card timeline-content">
+              <span class="timeline-year">2022 - 2025 (8 JUNI 2025)</span>
+              <h3>PONPES MA MINHADLUL ULUM</h3>
+              <p>Menyelesaikan pendidikan Madrasah Aliyah berbasis pesantren serta menempa kemandirian dan konsistensi.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-item" style="--icon-color: #a78bfa;">
+            <div class="timeline-marker icon-box">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            </div>
+            <div class="glass-card timeline-content">
+              <span class="timeline-year">2025 - SEKARANG</span>
+              <h3>POLITEKNIK NEGERI LAMPUNG</h3>
+              <p class="edu-major">S1 Teknologi Rekayasa Perangkat Lunak</p>
+              <p>Mendalami rekayasa perangkat lunak modern, perancangan sistem, pengembangan web, dan teknologi informasi.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Hobby Section -->
+    <section id="hobby" class="content-section section-anchor">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker">04 &bull; Minat</span>
+          <h2 class="section-title">Hobby</h2>
+          <p class="section-subtitle">
+            Aktivitas di luar perkuliahan yang menjaga energi, kreativitas, dan keseimbangan hidup saya.
+          </p>
+        </div>
+
+        <div class="cards-grid hobby-grid">
+          <article class="glass-card hobby-card reveal-item" style="--icon-color: #fb7185;">
+            <div class="icon-box">
+              <i class="fa-solid fa-dumbbell" aria-hidden="true"></i>
+            </div>
+            <h3>Gym</h3>
+            <p>Menjaga kebugaran tubuh, kekuatan fisik, dan konsistensi pola hidup sehat setiap hari.</p>
+          </article>
+
+          <article class="glass-card hobby-card reveal-item" style="--icon-color: #22d3ee;">
+            <div class="icon-box">
+              <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+            </div>
+            <h3>Coding</h3>
+            <p>Mengeksplorasi baris kode, membangun proyek kreatif, dan memecahkan masalah dengan teknologi.</p>
+          </article>
+
+          <article class="glass-card hobby-card reveal-item" style="--icon-color: #c084fc;">
+            <div class="icon-box">
+              <i class="fa-solid fa-gamepad" aria-hidden="true"></i>
+            </div>
+            <h3>Play The Game</h3>
+            <p>Melatih strategi, fokus, dan refleks sekaligus menyegarkan pikiran di waktu luang.</p>
+          </article>
+
+          <article class="glass-card hobby-card reveal-item" style="--icon-color: #34d399;">
+            <div class="icon-box">
+              <i class="fa-solid fa-headphones" aria-hidden="true"></i>
+            </div>
+            <h3>Play The Music</h3>
+            <p>Menikmati alunan musik untuk menjaga suasana hati tetap produktif saat belajar dan berkarya.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact & Message Box Section -->
+    <section id="contact" class="content-section section-anchor">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker">05 &bull; Hubungi Saya</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Tertarik berkolaborasi atau ingin berdiskusi? Hubungi saya atau kirim pesan langsung ke email saya.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Contact Info Cards -->
+          <div class="contact-info-list">
+            <div class="glass-card contact-info-card reveal-item" style="--icon-color: #fb7185;">
+              <div class="icon-box">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              </div>
+              <div class="contact-detail">
+                <h3>Address</h3>
+                <p>Merak Batin, Natar, Lampung Selatan, 35362</p>
+              </div>
+            </div>
+
+            <a
+              href="tel:+621539258220"
+              class="glass-card contact-info-card reveal-item"
+              style="--icon-color: #34d399;"
+            >
+              <div class="icon-box">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              </div>
+              <div class="contact-detail">
+                <h3>Phone</h3>
+                <p>+621539258220</p>
+              </div>
+            </a>
+
+            <a
+              href="mailto:raihanfirdaus627@gmail.com"
+              class="glass-card contact-info-card reveal-item"
+              style="--icon-color: #60a5fa;"
+            >
+              <div class="icon-box">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              </div>
+              <div class="contact-detail">
+                <h3>Email</h3>
+                <p>raihanfirdaus627@gmail.com</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Message Box -->
+          <div class="glass-card message-box-card reveal-item">
+            <div class="message-box-header">
+              <div class="icon-box" style="--icon-color: #a78bfa;">
+                <i class="fa-solid fa-envelope-open-text" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3>Message Box</h3>
+                <p>Pesan Anda akan dikirim langsung ke <strong>raihanfirdaus627@gmail.com</strong></p>
+              </div>
+            </div>
+
+            <form
+              id="contact-form"
+              class="contact-form"
+              action="https://formsubmit.co/raihanfirdaus627@gmail.com"
+              method="POST"
+            >
+              <!-- FormSubmit Configuration -->
+              <input type="hidden" name="_subject" value="Pesan Baru dari Portfolio Reizzy7!" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_captcha" value="false" />
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="sender-name">Nama Lengkap</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-user input-icon" style="--icon-color: #38bdf8;"></i>
+                    <input
+                      type="text"
+                      id="sender-name"
+                      name="name"
+                      placeholder="Masukkan nama Anda"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="sender-email">Email Anda</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-at input-icon" style="--icon-color: #f472b6;"></i>
+                    <input
+                      type="email"
+                      id="sender-email"
+                      name="email"
+                      placeholder="nama@email.com"
+                      required
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-subject">Subjek</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-tag input-icon" style="--icon-color: #fbbf24;"></i>
+                  <input
+                    type="text"
+                    id="sender-subject"
+                    name="subject"
+                    placeholder="Contoh: Kolaborasi Proyek Web / UI Design"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message">Pesan</label>
+                <div class="input-wrapper textarea-wrapper">
+                  <i class="fa-solid fa-comment-dots input-icon" style="--icon-color: #34d399;"></i>
+                  <textarea
+                    id="sender-message"
+                    name="message"
+                    rows="5"
+                    placeholder="Tulis pesan Anda di sini..."
+                    required
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="submit-btn" class="btn btn-primary btn-full">
+                  <i class="fa-solid fa-paper-plane" id="submit-icon"></i>
+                  <span id="submit-text">Kirim Pesan Sekarang</span>
+                </button>
+              </div>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Reizzy7</span>
+        <p>Develop yourself every single day.</p>
+      </div>
+
+      <div class="footer-socials" aria-label="Sosial Media">
+        <!-- Ganti href GitHub & Instagram sesuai username akun kamu -->
+        <a
+          href="https://github.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          style="--icon-color: #e2e8f0;"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </a>
+
+        <a
+          href="mailto:raihanfirdaus627@gmail.com"
+          class="social-link"
+          style="--icon-color: #38bdf8;"
+          aria-label="Email"
+          title="Email: raihanfirdaus627@gmail.com"
+        >
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        </a>
+
+        <a
+          href="https://instagram.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          style="--icon-color: #ec4899;"
+          aria-label="Instagram"
+          title="Instagram"
+        >
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        </a>
+
+        <a
+          href="https://wa.me/621539258220"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          style="--icon-color: #22c55e;"
+          aria-label="WhatsApp"
+          title="WhatsApp: +621539258220"
+        >
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <p class="footer-copy">2026 - Made by Muhamad Raihan Firdaus</p>
+    </div>
+  </footer>
+
+  <!-- Main Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
