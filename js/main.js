@@ -36,7 +36,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (animate && themeToggleBtn) {
       themeToggleBtn.classList.remove('is-animating');
-      // Force reflow so rapid clicks replay the animation cleanly
       void themeToggleBtn.offsetWidth;
       themeToggleBtn.classList.add('is-animating');
     }
@@ -188,7 +187,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Header scroll shadow
   window.addEventListener(
     'scroll',
     () => {
@@ -198,7 +196,6 @@ document.addEventListener('DOMContentLoaded', () => {
     { passive: true }
   );
 
-  // Scroll spy for sections
   const sections = document.querySelectorAll('main section[id]');
   if ('IntersectionObserver' in window && sections.length) {
     const spyObserver = new IntersectionObserver(
@@ -260,7 +257,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const ctx = canvas.getContext('2d');
     let stars = [];
     let shootingStar = null;
-    let animationFrameId = null;
 
     function resizeCanvas() {
       canvas.width = window.innerWidth;
@@ -344,7 +340,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
       }
 
-      animationFrameId = requestAnimationFrame(drawGalaxy);
+      requestAnimationFrame(drawGalaxy);
     }
 
     resizeCanvas();
@@ -354,7 +350,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-     /* ------------------------------------------------------------------------
+  /* ------------------------------------------------------------------------
      7. Message Box Form Submission (Directly to raihanfirdaus627@gmail.com)
      ------------------------------------------------------------------------ */
   if (contactForm) {
@@ -387,6 +383,7 @@ document.addEventListener('DOMContentLoaded', () => {
             message,
             _subject: `[Reizzy7 Portfolio] ${subject}`,
             _template: 'table',
+            _captcha: 'false',
           }),
         });
 
@@ -399,6 +396,14 @@ document.addEventListener('DOMContentLoaded', () => {
           );
           contactForm.reset();
         } else {
+          if (result.message && result.message.toLowerCase().includes('activat')) {
+            showFormStatus(
+              'Form butuh aktivasi pertama kali. Membuka halaman aktivasi FormSubmit...',
+              'error'
+            );
+            contactForm.submit();
+            return;
+          }
           throw new Error(result.message || 'Pengiriman gagal');
         }
       } catch (err) {
@@ -407,9 +412,14 @@ document.addEventListener('DOMContentLoaded', () => {
         )}&body=${encodeURIComponent(`Nama: ${name}\nEmail: ${email}\n\nPesan:\n${message}`)}`;
 
         showFormStatus(
-          `Pengiriman otomatis belum aktif/terkoneksi. Silakan <a href="${mailtoLink}">klik di sini untuk kirim langsung via aplikasi Email Anda</a>.`,
+          `Pengiriman AJAX terblokir/belum aktif. <button type="button" id="fallback-submit-btn" style="background:none;border:none;color:inherit;text-decoration:underline;font-weight:700;cursor:pointer;">Klik di sini untuk kirim langsung via FormSubmit</button> atau <a href="${mailtoLink}">kirim via aplikasi Email</a>.`,
           'error'
         );
+
+        const fallbackBtn = document.getElementById('fallback-submit-btn');
+        if (fallbackBtn) {
+          fallbackBtn.addEventListener('click', () => contactForm.submit());
+        }
       } finally {
         setSubmitting(false);
       }
