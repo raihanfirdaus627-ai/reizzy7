@@ -354,7 +354,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-      /* ------------------------------------------------------------------------
+     /* ------------------------------------------------------------------------
      7. Message Box Form Submission (Directly to raihanfirdaus627@gmail.com)
      ------------------------------------------------------------------------ */
   if (contactForm) {
@@ -387,7 +387,6 @@ document.addEventListener('DOMContentLoaded', () => {
             message,
             _subject: `[Reizzy7 Portfolio] ${subject}`,
             _template: 'table',
-            _captcha: 'false',
           }),
         });
 
@@ -400,15 +399,6 @@ document.addEventListener('DOMContentLoaded', () => {
           );
           contactForm.reset();
         } else {
-          // Jika butuh aktivasi pertama kali atau verifikasi FormSubmit, kirim via form standar
-          if (result.message && result.message.toLowerCase().includes('activat')) {
-            showFormStatus(
-              'Form butuh aktivasi pertama kali. Membuka halaman aktivasi FormSubmit...',
-              'error'
-            );
-            contactForm.submit();
-            return;
-          }
           throw new Error(result.message || 'Pengiriman gagal');
         }
       } catch (err) {
@@ -417,16 +407,30 @@ document.addEventListener('DOMContentLoaded', () => {
         )}&body=${encodeURIComponent(`Nama: ${name}\nEmail: ${email}\n\nPesan:\n${message}`)}`;
 
         showFormStatus(
-          `Pengiriman AJAX terblokir/gagal. <button type="button" id="fallback-submit-btn" style="background:none;border:none;color:inherit;text-decoration:underline;font-weight:700;cursor:pointer;">Klik di sini untuk kirim langsung</button> atau <a href="${mailtoLink}">kirim via aplikasi Email</a>.`,
+          `Pengiriman otomatis belum aktif/terkoneksi. Silakan <a href="${mailtoLink}">klik di sini untuk kirim langsung via aplikasi Email Anda</a>.`,
           'error'
         );
-
-        const fallbackBtn = document.getElementById('fallback-submit-btn');
-        if (fallbackBtn) {
-          fallbackBtn.addEventListener('click', () => contactForm.submit());
-        }
       } finally {
         setSubmitting(false);
       }
     });
   }
+
+  function setSubmitting(isLoading) {
+    if (!submitBtn) return;
+    submitBtn.disabled = isLoading;
+    if (isLoading) {
+      submitIcon.className = 'fa-solid fa-spinner fa-spin';
+      submitText.textContent = 'Mengirim Pesan...';
+    } else {
+      submitIcon.className = 'fa-solid fa-paper-plane';
+      submitText.textContent = 'Kirim Pesan Sekarang';
+    }
+  }
+
+  function showFormStatus(htmlMessage, type) {
+    if (!formStatus) return;
+    formStatus.innerHTML = htmlMessage;
+    formStatus.className = `form-status is-visible ${type === 'success' ? 'is-success' : 'is-error'}`;
+  }
+});
